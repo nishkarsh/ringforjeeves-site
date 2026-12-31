@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#121628">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Public+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/site.css">
+<title>Install Jeeves in your Google Cloud · Ring for Jeeves</title>
+<meta name="description" content="For households holding a Jeeves licence: put Jeeves on a small machine in your own Google Cloud project, with one button and a guide beside it.">
+<link rel="canonical" href="https://ringforjeeves.com/install/">
+</head>
+<body>
+<main class="wrap">
+  <header class="letterhead rise">
+    <a href="/" class="crest" aria-label="Ring for Jeeves, home"><img src="/icon.png" width="80" height="80" alt="The Jeeves icon: a gold hexagon glowing on a navy ground"></a>
+    <p class="eyebrow">Ring for Jeeves</p>
+    <h1 style="font-size:clamp(2.4rem,8vw,3.5rem)">Taking up his post</h1>
+    <p class="subtitle">Jeeves in your own Google Cloud, with one button.</p>
+    <div class="hairline" role="presentation"></div>
+  </header>
+
+  <div class="letter rise">
+    <p>If you hold a licence, Jeeves can live on one small machine in your own Google Cloud project: always on, with no door open to the internet, reached from your phone through a private network of your own.</p>
+  </div>
+
+  <section class="rise" aria-labelledby="need">
+    <p class="label" id="need">Have these to hand</p>
+    <div class="ledger">
+      <section>
+        <h3>Yours already</h3>
+        <ul>
+          <li>Your licence<small>the <code>.jeeveslicence</code> file, opened so you can copy it</small></li>
+          <li>Your phone<small>with Jeeves for iPhone or Jeeves for Android</small></li>
+          <li>A Claude subscription<small>in your name; he thinks with it</small></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Made along the way</h3>
+        <ul>
+          <li>A Google Cloud project<small>with billing on; about $1&ndash;2 a month</small></li>
+          <li>A Tailscale account<small>free, in your own name</small></li>
+          <li>His Tailscale key<small>the guide shows how</small></li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+  <section class="rise" aria-labelledby="begin">
+    <p class="label" id="begin">Begin</p>
+    <div class="doc">
+      <p>The button opens Google&rsquo;s Cloud Shell, already signed in to your Google account, with the installer in its terminal and a guide beside it. The guide takes you through every step, about half an hour in all, most of it waiting. Use a computer: the guide and the terminal need a wide screen.</p>
+      <p class="cta"><a href="https://shell.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/nishkarsh/ringforjeeves-site&amp;cloudshell_git_branch=main&amp;cloudshell_workspace=install&amp;cloudshell_tutorial=tutorial.md&amp;show=terminal"><img alt="Open in Cloud Shell" src="https://gstatic.com/cloudssh/images/open-btn.svg" width="190" height="40"></a></p>
+      <p>If Cloud Shell asks whether you trust this repository, say you trust it. Without your trust, Cloud Shell runs the installer without your Google sign-in, and it can make nothing in your project.</p>
+    </div>
+  </section>
+
+  <section class="rise" aria-labelledby="kept">
+    <p class="label" id="kept">What goes where</p>
+    <div class="doc">
+      <ul>
+        <li>Your Tailscale key and your licence go to your own project&rsquo;s Secret Manager, and are never shown on screen or written on a command line.</li>
+        <li>His machine, its disk, its daily snapshots and his backup bucket are all in your project. His backups are sealed with twelve words that only you hold.</li>
+        <li>To fetch Jeeves, and each newer version of him, his machine proves your licence to our download service with a signature it makes itself. The licence itself is never sent.</li>
+      </ul>
+      <p>The installer is a plain script you can read before you run it: <a href="/install/install.sh">install.sh</a>, and the <a href="/install/cloud/jeeves-boot.sh">boot script</a> his machine runs. It is safe to run again at any time: it looks first, and makes only what is missing.</p>
+    </div>
+  </section>
+
+  <p class="sign rise">Yours faithfully, Jeeves.</p>
+</main>
+<footer><div class="in"><span>&copy; 2026 Nishkarsh Sharma</span><nav aria-label="Footer"><a href="/">Home</a><a href="/privacy">Privacy</a><a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a></nav></div></footer>
+</body>
+</html>

@@ -92,3 +92,8 @@ footer nav{display:flex;gap:1.25rem;flex-wrap:wrap}
 .doc ol{padding-left:1.4rem;margin:0 0 1rem}
 
 .doc code.scope{overflow-wrap:normal;word-break:keep-all}
+
+/* install */
+.cta{margin:1.75rem 0}
+.cta img{display:block}
+.ledger code{font-family:var(--mono);font-size:.85em}

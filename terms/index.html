@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#121628">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Public+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/site.css">
+<title>Terms &middot; Ring for Jeeves</title>
+<meta name="description" content="The terms on which a Jeeves licence is given: what a licence is, how it is checked, and what you run and answer for yourself.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Terms, Ring for Jeeves">
+<meta property="og:description" content="Jeeves is licensed to you, not sold. What a licence is, how it is checked, and what you run yourself.">
+<meta property="og:image" content="https://ringforjeeves.com/icon.png">
+<meta property="og:url" content="https://ringforjeeves.com/terms/">
+<link rel="canonical" href="https://ringforjeeves.com/terms/">
+<!-- DRAFT: every "[TO CONFIRM: …]" below is a decision only the owner can make, and the page needs a legal read before it is relied on. -->
+</head>
+<body>
+<main class="wrap">
+  <header class="letterhead rise">
+    <a href="/" class="crest" aria-label="Ring for Jeeves, home"><img src="/icon.png" width="80" height="80" alt="The Jeeves icon: a gold hexagon glowing on a navy ground"></a>
+    <p class="eyebrow">Ring for Jeeves</p>
+    <h1 style="font-size:clamp(2.4rem,8vw,3.5rem)">Terms</h1>
+    <p class="subtitle">The terms on which Jeeves enters your service.</p>
+    <!-- TO CONFIRM: the date these terms take effect. -->
+    <p class="updated">Last updated [TO CONFIRM: date of publication]</p>
+    <div class="hairline" role="presentation"></div>
+  </header>
+
+  <article class="doc rise">
+    <nav class="toc" aria-label="Contents">
+      <p>Contents</p>
+      <ol>
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#what">What Jeeves is</a></li>
+        <li><a href="#licence">Your licence</a></li>
+        <li><a href="#checked">How your licence is checked</a></li>
+        <li><a href="#yours">What you run, and answer for</a></li>
+        <li><a href="#updates">Updates</a></li>
+        <li><a href="#ai">What he says</a></li>
+        <li><a href="#price">Price and refunds</a></li>
+        <li><a href="#warranty">Warranty and liability</a></li>
+        <li><a href="#ending">Ending the licence</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="#age">Age</a></li>
+        <li><a href="#law">Governing law</a></li>
+        <li><a href="#changes">Changes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="who">Who we are</h2>
+    <!-- TO CONFIRM: the legal name and address of the seller or licensor. -->
+    <p>Jeeves is made by Nishkarsh Sharma (&ldquo;we&rdquo;, &ldquo;us&rdquo;). [TO CONFIRM: legal name and postal address of the person or company that grants the licence.] These terms apply to anyone who holds a Jeeves licence (&ldquo;you&rdquo;).</p>
+
+    <h2 id="what">What Jeeves is</h2>
+    <p>Jeeves is software: a background service that runs on a machine you control (a Mac, a machine in your own Google Cloud project, or another Linux computer), and apps for iPhone, Android and the Mac that talk to it. He is given by invitation and is not offered to the public. How he handles your data is set out in the <a href="/privacy">Privacy Policy</a>, which forms part of these terms.</p>
+
+    <h2 id="licence">Your licence</h2>
+    <p>Jeeves is licensed to you, not sold. The software and its text, his personality included, may not be copied or passed on.</p>
+    <ul>
+      <li>A licence is a file ending <code>.jeeveslicence</code>. It names the person it was issued to, its kind, the day it was issued and the day it ends.</li>
+      <li>It is for the household it was issued to. [TO CONFIRM: how many households, servers or people one licence covers.]</li>
+      <li>It contains keys. Keep it private: anyone who holds a copy can fetch Jeeves and use our services in your licence&rsquo;s name.</li>
+      <li>Every licence has an end date. After it ends there is a fortnight&rsquo;s grace. After the grace, Jeeves stops his own rounds (briefings and watching your mail and diary), and our download and wake-up services refuse the licence. What he keeps on your server is not deleted by a licence ending.</li>
+      <li>We may withdraw a licence; our download and wake-up services then refuse it. [TO CONFIRM: when a licence may be withdrawn.]</li>
+      <li>[TO CONFIRM: how a licence is renewed, and on what terms.]</li>
+    </ul>
+
+    <h2 id="checked">How your licence is checked</h2>
+    <p>Your server checks your licence itself, without contacting us. Your licence is shown to our services only when your server fetches Jeeves or checks for a newer version, and when it asks our wake-up service to ring your phone. Even then the licence file is never sent: your server sends its identifier, its end date and a certificate from it, and signs the request with a key from it. The details are in the <a href="/privacy#us">Privacy Policy</a>.</p>
+
+    <h2 id="yours">What you run, and answer for</h2>
+    <p>Jeeves runs on things that are yours, under your own accounts. You are responsible for them, for their terms, and for their costs:</p>
+    <ul>
+      <li><strong>Your server.</strong> Your Mac or Linux computer; or, on Google Cloud, your own project, where his machine, disk, snapshots, backup bucket and secrets are made and billed to you by Google. Who else you give access to that project can reach what he keeps; the installer names them before it makes anything.</li>
+      <li><strong>Your Claude subscription.</strong> Jeeves thinks with your own Claude subscription, through Anthropic&rsquo;s Claude Code software, under Anthropic&rsquo;s terms. If you choose another AI service instead, the same applies to it.</li>
+      <li><strong>Your Tailscale account</strong>, in your own name, through which your phone reaches your server. Whoever administers that network can reach every machine on it.</li>
+      <li><strong>The services you connect</strong>: your Google accounts and any other service whose keys you give him.</li>
+      <li><strong>Your backups and your twelve words.</strong> Backups are sealed with a key made from twelve words that you are shown once. We do not hold them and cannot recover them. If you lose your server and your twelve words, your backups cannot be opened.</li>
+    </ul>
+
+    <h2 id="updates">Updates</h2>
+    <p>Newer versions come from our download service. In his standing orders you choose whether he takes them up by himself, asks you first, or does not look for them at all. [TO CONFIRM: for how long updates are provided under a licence, and whether a version stops being supported.]</p>
+    <p>The installer for Google Cloud, and the script his machine runs, are published on this site for you to read before you run them.</p>
+
+    <h2 id="ai">What he says</h2>
+    <p>What Jeeves writes and says is produced by an AI model and can be wrong or out of date. Check anything that matters before you rely on it. He leaves drafts for you to send; he does not send mail himself.</p>
+
+    <h2 id="price">Price and refunds</h2>
+    <!-- TO CONFIRM: whether licences are paid for, the price, how payment is taken, and the refund and cancellation policy (including any statutory cooling-off right that applies). -->
+    <p>[TO CONFIRM: price, payment, and refunds.]</p>
+
+    <h2 id="warranty">Warranty and liability</h2>
+    <!-- TO CONFIRM: warranty wording and any limit of liability. Not drafted here: this needs a lawyer. -->
+    <p>[TO CONFIRM: warranty and limitation of liability.]</p>
+
+    <h2 id="ending">Ending the licence</h2>
+    <!-- TO CONFIRM: how either side may end the licence, and what the holder must do afterwards. -->
+    <p>[TO CONFIRM: how you or we may end the licence, and what happens then.] You can remove Jeeves at any time, as described in the <a href="/privacy#deletion">Privacy Policy</a>.</p>
+
+    <h2 id="support">Support</h2>
+    <!-- TO CONFIRM: what support is offered, if any, and how quickly. -->
+    <p>Questions are welcome at <a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a>. [TO CONFIRM: what support is offered, and any commitment to it.]</p>
+
+    <h2 id="age">Age</h2>
+    <!-- TO CONFIRM: the minimum age; the Privacy Policy used to say 16. -->
+    <p>[TO CONFIRM: minimum age to hold a licence.]</p>
+
+    <h2 id="law">Governing law</h2>
+    <!-- TO CONFIRM: governing law and courts. -->
+    <p>[TO CONFIRM: governing law and jurisdiction.]</p>
+
+    <h2 id="changes">Changes to these terms</h2>
+    <!-- TO CONFIRM: how holders are told of changes, and whether changes bind existing licences. -->
+    <p>If these terms change, we will post the update on this page with a new date. [TO CONFIRM: how changes apply to licences already issued.]</p>
+
+    <h2 id="contact">Contact</h2>
+    <p><a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a>.</p>
+  </article>
+</main>
+<footer><div class="in"><span>&copy; 2026 Nishkarsh Sharma</span><nav aria-label="Footer"><a href="/">Home</a><a href="/privacy">Privacy</a><a href="/terms/">Terms</a><a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a></nav></div></footer>
+</body>
+</html>

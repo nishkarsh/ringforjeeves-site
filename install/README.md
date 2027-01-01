@@ -17,7 +17,8 @@ JEEVES_GCP_PROJECT=<the project picked in the guide> bash install.sh gcp
 
 The installer files are copies. Change them in Jeeves's `deploy/public`, where
 they are tested, then copy them here again; never edit them in this folder.
-They hold no secrets and none of Jeeves's own code.
+They hold no secrets, and none of the code of Jeeves himself beyond the
+machine's own updater, which the boot script lays down.
 
 Since GitHub Pages serves this folder, the installer also runs straight from
 the site, with no button:

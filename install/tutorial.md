@@ -6,7 +6,10 @@
 
 This guide puts Jeeves on one small machine in **your own** Google Cloud
 project: always on, with no door open to the internet. Your phone reaches him
-through a private Tailscale network of your own. Nothing passes through us.
+through a private Tailscale network of your own. Nothing of your affairs
+passes through us: our services see only your licence's number, when he
+fetches Jeeves and checks for updates, and when he rings your phone
+(ringforjeeves.com/privacy says exactly what).
 
 Have these to hand before you start:
 
@@ -15,8 +18,10 @@ Have these to hand before you start:
 * **Your phone**, with Jeeves for iPhone or Jeeves for Android installed.
 * **A Claude subscription** in your name. Jeeves thinks with it.
 
-It takes about half an hour, most of it waiting. He costs about $1 to $2 a
-month on Google's smallest machine.
+It takes about half an hour, most of it waiting. Google charges your project
+for what he uses: his machine is Google's smallest, which its free tier may
+cover, but his way out to the internet, snapshots, bucket and keys' store are
+charged at Google's prices.
 
 Click **Start**.
 
@@ -125,15 +130,18 @@ terminal's maximise button, until the code fits.
 On your phone, with Tailscale on:
 
 1. Open Jeeves and **scan the code**. Your phone becomes his owner.
-2. Present your licence when Jeeves asks for it.
+2. If Jeeves asks for your licence, present it. (The installer normally
+   hands it to him already.)
 3. Sign him in with **your Claude subscription**.
 
-Then arm his backups from Jeeves for iPhone: **Orders › Safekeeping › Arm
-backups…** He shows you twelve words once; write them down. Without them,
-nobody can open his backups, us included.
+Then arm his backups from Jeeves on your phone, iPhone or Android:
+**Orders › Safekeeping › Arm backups…** He shows you twelve words once; write
+them down. Away from his machine, nobody can open his backups without them,
+us included.
 
-To pair another phone of yours later, run the same command again for a new
-invitation.
+To pair another phone of yours later, ask from the phone that is already
+his: on the iPhone, **Orders › Phones and devices › Another phone**; on
+Android, **Orders › The connection › Invite another phone of mine**.
 
 ## Done
 
@@ -141,7 +149,8 @@ invitation.
 
 Jeeves is now in service from your own Google Cloud.
 
-**Another household** in the same project shares nothing with the first;
+**Another household** in the same project gets its own machine, disk, keys
+and backup bucket, though anyone with access to the project can reach both;
 give it a name of its own:
 
 ```sh

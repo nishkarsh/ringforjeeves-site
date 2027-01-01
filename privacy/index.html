@@ -11,10 +11,10 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Public+Sans:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="/site.css">
 <title>Privacy Policy &middot; Ring for Jeeves</title>
-<meta name="description" content="How Jeeves, a private digital butler for the Mac, handles your data, including Google user data. Everything stays on your Mac.">
+<meta name="description" content="How Jeeves, a private digital butler that runs on a machine you control, handles your data, including Google user data: what stays on your machine, and exactly what leaves it, to whom.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Privacy Policy, Ring for Jeeves">
-<meta property="og:description" content="Jeeves runs entirely on your own Mac. We operate no servers that receive your data and cannot see it.">
+<meta property="og:description" content="Jeeves runs on a machine you control. What he keeps stays there; this page names every service that receives anything, and what.">
 <meta property="og:image" content="https://ringforjeeves.com/icon.png">
 <meta property="og:url" content="https://ringforjeeves.com/privacy">
 <link rel="canonical" href="https://ringforjeeves.com/privacy">
@@ -26,7 +26,8 @@
     <p class="eyebrow">Ring for Jeeves</p>
     <h1 style="font-size:clamp(2.4rem,8vw,3.5rem)">Privacy Policy</h1>
     <p class="subtitle">What Jeeves keeps, where, and who ever sees it.</p>
-    <p class="updated">Last updated 9 October 2026</p>
+    <!-- TO CONFIRM: the date this version is published. -->
+    <p class="updated">Last updated [TO CONFIRM: date of publication]</p>
     <div class="hairline" role="presentation"></div>
   </header>
 
@@ -36,98 +37,153 @@
       <ol>
         <li><a href="#who">Who we are</a></li>
         <li><a href="#how">How Jeeves runs</a></li>
-        <li><a href="#stores">What Jeeves stores</a></li>
+        <li><a href="#stores">What Jeeves stores, and where</a></li>
         <li><a href="#google">Google user data</a></li>
-        <li><a href="#use">How we use it</a></li>
-        <li><a href="#sharing">Sharing and transfer</a></li>
+        <li><a href="#use">How Google user data is used</a></li>
+        <li><a href="#minds">The AI that thinks for him</a></li>
         <li><a href="#limited">Limited Use</a></li>
+        <li><a href="#us">What reaches us</a></li>
         <li><a href="#other">Other services</a></li>
+        <li><a href="#backups">Backups</a></li>
         <li><a href="#security">Security</a></li>
         <li><a href="#deletion">Retention and deletion</a></li>
+        <li><a href="#site">This website</a></li>
         <li><a href="#children">Children</a></li>
+        <li><a href="#rights">Your rights</a></li>
         <li><a href="#changes">Changes</a></li>
         <li><a href="#contact">Contact</a></li>
       </ol>
     </nav>
 
     <h2 id="who">Who we are</h2>
-    <p>Jeeves is personal software made by Nishkarsh Sharma (&ldquo;we&rdquo;). It is given privately to a small number of friends and family, and is not offered to the public. You can reach us at <a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a>.</p>
+    <!-- TO CONFIRM: the legal person or company responsible, its address, and its data-protection role (controller for what reaches us). -->
+    <p>Jeeves is software made by Nishkarsh Sharma (&ldquo;we&rdquo;, &ldquo;us&rdquo;). [TO CONFIRM: legal name and postal address of the person or company responsible for this policy.] It is given by invitation to a small number of households, and is not offered to the public. You can reach us at <a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a>.</p>
 
     <h2 id="how">How Jeeves runs</h2>
-    <p>Jeeves runs entirely on your own Mac, as an app together with a background service. There is no Jeeves server and no Jeeves cloud account. We operate no servers that receive your data, and we cannot see any user&rsquo;s data.</p>
-    <p>Your licence is verified offline, on your Mac; nothing is sent to us to check it. Jeeves contains no analytics, telemetry, advertising or tracking of any kind.</p>
+    <p>Jeeves runs on a machine that you control, which this policy calls <strong>your server</strong>. It is one of:</p>
+    <ul>
+      <li>your own Mac, as an app together with a background service; or</li>
+      <li>a small machine in your own Google Cloud project, made by our installer (see <a href="/install/">Install</a>); or</li>
+      <li>another computer of yours running Linux.</li>
+    </ul>
+    <p>The Jeeves apps for iPhone and Android, and the Mac app, talk to your server over your own Tailscale network. We do not run a server that holds your household&rsquo;s data, and there is no Jeeves cloud account.</p>
+    <p>We do run a few small services that your server contacts: a download and update service, a wake-up service for your phone&rsquo;s notifications, and a store for a picture you choose to attach to feedback. If you agree, usage figures and crash reports go to an analytics service we use. Each is described under <a href="#us">What reaches us</a>, with exactly what it receives.</p>
 
     <h2 id="stores">What Jeeves stores, and where</h2>
-    <p>Everything Jeeves keeps lives in a folder on your Mac (<code>~/Library/Application Support/Jeeves</code>):</p>
+    <p>Everything Jeeves keeps lives in his household folder on your server: on a Mac, <code>~/Library/Application Support/Jeeves</code>; on a Google Cloud install, on his machine&rsquo;s disk in your project. It holds:</p>
     <ul>
       <li>His memory and notes about your affairs. These are plain-text files that you can open, read, correct or delete. They may include facts drawn from your mail and calendar, such as a booking date.</li>
-      <li>Your conversation history with him.</li>
-      <li>His settings.</li>
-      <li>Your Google sign-in tokens, held in files readable only by your macOS user account.</li>
+      <li>Your recent conversation history with him, and the working transcripts that the Claude Code software keeps for each conversation until the conversation is retired.</li>
+      <li>His settings and standing orders.</li>
+      <li>Your licence, and the sign-in tokens and keys for the services you connect: Google tokens, your Claude or ChatGPT sign-in, and any keys you add.</li>
+      <li>A local history of changes to his folder, kept on the same machine.</li>
     </ul>
-    <p>If you switch on backups, a backup encryption key is kept in the macOS Keychain.</p>
+    <p>Jeeves does not encrypt these files himself today. They are readable only by the account he runs under, and they are protected by whatever disk encryption your server has: FileVault, if you have turned it on, on a Mac; Google&rsquo;s own encryption of its disks on Google Cloud. On a Mac, some keys (your Claude sign-in and the backup key) are kept in the macOS Keychain; on other servers they are kept in files on the same disk, readable only by his account. Anyone who can read your server&rsquo;s disk, or control it while it runs, can read what he keeps.</p>
+    <p>On a Google Cloud install, his disk is also copied to a daily snapshot in your project, and each snapshot is kept for seven days. Snapshots contain everything listed above.</p>
+    <p>The phone apps keep the key that pairs them with your server.</p>
 
     <h2 id="google">Google user data</h2>
-    <p>Jeeves accesses Google data only after you connect your Google account and grant consent. It asks for two permissions (scopes):</p>
+    <p>Jeeves accesses Google data only after you connect a Google account and grant consent. For your personal account, he asks for three permissions (scopes):</p>
     <table>
       <thead><tr><th scope="col">Scope</th><th scope="col">What Jeeves does with it</th></tr></thead>
       <tbody>
-        <tr><td><code class="scope">https://www.googleapis.com/<wbr>auth/<wbr>gmail.readonly</code></td><td>Reads your messages to notice bookings, deadlines, renewals, commitments and the like. It cannot send, delete or change mail.</td></tr>
-        <tr><td><code class="scope">https://www.googleapis.com/<wbr>auth/<wbr>calendar.events</code></td><td>Reads your events to prepare briefings, and may create or change events when you ask him to.</td></tr>
+        <tr><td><code class="scope">https://www.googleapis.com/<wbr>auth/<wbr>gmail.readonly</code></td><td>Reads your messages to notice bookings, deadlines, renewals, commitments and the like.</td></tr>
+        <tr><td><code class="scope">https://www.googleapis.com/<wbr>auth/<wbr>gmail.compose</code></td><td>Leaves draft replies in your mailbox for you to review and send. Google&rsquo;s permission to write drafts also allows sending mail; Jeeves does not send mail.</td></tr>
+        <tr><td><code class="scope">https://www.googleapis.com/<wbr>auth/<wbr>calendar.events</code></td><td>Reads your events to prepare briefings, and creates events when you ask him to.</td></tr>
       </tbody>
     </table>
-    <p>You may also connect a separate work Google account. It is used read-only, for your work calendar and meeting preparation.</p>
+    <p>You may also connect a separate work Google account. For it, he asks only for <code class="scope">gmail.readonly</code> and <code class="scope">calendar.events.readonly</code>: he reads your work mail and calendar, for briefings and meeting preparation, and cannot change either.</p>
 
-    <h2 id="use">How we use Google user data</h2>
-    <p>Solely to provide Jeeves&rsquo;s features to you: briefings, reminders, keeping track of commitments, and answering your questions.</p>
+    <h2 id="use">How Google user data is used</h2>
+    <p>Solely to provide Jeeves&rsquo;s features to you: briefings, reminders, keeping track of commitments, drafting replies, and answering your questions.</p>
     <ul>
       <li>We do not sell it.</li>
       <li>We do not use it for advertising.</li>
       <li>We do not use it to build or train AI or machine-learning models, generalised or otherwise.</li>
-      <li>We do not transfer it to anyone except as described below.</li>
-      <li>No human, the developer included, reads it. It never reaches us.</li>
+      <li>It is transferred only to the AI provider that thinks for Jeeves, as described in the next section.</li>
+      <li>It does not reach us, and no one here reads it, unless you yourself put some of it in a message you send us from Feedback.</li>
     </ul>
 
-    <h2 id="sharing">Sharing and transfer</h2>
-    <p>To understand your messages and compose replies, Jeeves sends relevant content, which can include excerpts of your mail and calendar entries, to Anthropic&rsquo;s Claude. This is done through the Claude Code software running on your own Mac, using your own Claude subscription and account. That processing is governed by Anthropic&rsquo;s terms and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>, and by the settings of your own Claude account, including whether conversations may be used to improve Anthropic&rsquo;s models.</p>
-    <p>There is no other transfer of Google user data.</p>
+    <h2 id="minds">The AI that thinks for him</h2>
+    <p>To understand your affairs and answer you, Jeeves sends the content needed for each task to an AI provider. This can include your words and your conversation with him, his notes, the senders, subjects and opening lines of new mail, the full text (and PDF attachments) of messages he opens, your calendar events, and content from any other service you connect or any document you give him.</p>
+    <ul>
+      <li><strong>Anthropic&rsquo;s Claude</strong> is the default. Jeeves uses it through the Claude Code software on your server, signed in with your own Claude subscription. That processing is governed by Anthropic&rsquo;s terms and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>, and by the settings of your own Claude account, including whether conversations may be used to improve Anthropic&rsquo;s models. Claude Code may also send Anthropic its own operational data, under Anthropic&rsquo;s terms; Jeeves does not turn this off.</li>
+      <li>If you choose instead, he can think with your own <strong>ChatGPT</strong> plan (OpenAI, which Jeeves asks not to store the requests), with <strong>another AI service</strong> whose address and key you set yourself, or with a metered Anthropic API key of your own. Whichever you choose receives the same kinds of content, under its own terms.</li>
+      <li>When you ask him something, Claude may search the web or open a web page to answer. He does not use the web in work that was started by incoming mail or other outside content, except to open an address you typed yourself.</li>
+    </ul>
 
     <h2 id="limited">Limited Use</h2>
     <div class="limited"><p>Jeeves&rsquo;s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p></div>
 
-    <h2 id="other">Other services, if you turn them on</h2>
-    <p>These are off unless you enable them.</p>
+    <h2 id="us">What reaches us</h2>
+    <p>Nothing of your household&rsquo;s content (your conversations, notes, mail or calendar) reaches us, except what you write to us yourself. These things do:</p>
     <ul>
-      <li><strong>Weather.</strong> Open-Meteo receives only a latitude and longitude, with no name or account.</li>
-      <li><strong>Optional read-only connections</strong> that you configure with your own keys: Slack, Linear, Notion, GitHub, Booking.com, Google Hotels via SerpApi, and Google Maps. Each receives only the requests needed for that feature.</li>
-      <li><strong>Notifications to your iPhone</strong> go from your Mac directly to Apple&rsquo;s push service.</li>
-      <li><strong>Encrypted backups,</strong> if switched on, are written to a folder you choose, by default your own iCloud Drive. They are encrypted on your Mac with a recovery phrase that only you hold; Apple and we cannot read them.</li>
+      <li><strong>Download and update checks.</strong> To fetch Jeeves when he is installed, and to check for newer versions (once a day, in the early morning, and shortly after each start), your server asks our download service at <code>pass.api.ringforjeeves.com</code>. It sends your licence&rsquo;s identifier and expiry date, a certificate from your licence (which names the same identifier, the expiry date and a public key), a random one-time reference, the time, whether it is a Mac, and a signature your server makes with the key in your licence. It never sends the licence file itself or its private keys. Jeeves is then downloaded from our storage with Google Cloud. The service runs on Google Cloud Run in Europe. Its own log records, per request, the hour, the outcome and a code derived from your licence identifier that changes every day; Google&rsquo;s request log for the service also records your server&rsquo;s IP address. [TO CONFIRM: how long those logs are kept.] You can stop these checks by setting updates to <em>off</em> in his standing orders; he then receives no updates.</li>
+      <li><strong>Waking your phone.</strong> Unless your household has its own Apple or Google push key, your server asks our wake-up service to ring your phone when he has something to tell you. For each ring it sends your licence&rsquo;s identifier, expiry date and certificate, your phone&rsquo;s push address, whether it is an iPhone or Android, a random one-time reference and the time, with a signature. It never sends what he has to say. Our service passes Apple the words &ldquo;A word from Jeeves&rdquo; and the reference, or passes Google an empty wake-up; your phone then fetches the real notification from your own server. This service also runs on Google Cloud Run in Europe; its own log records the hour, the platform, the outcome and the daily-changing code, and Google&rsquo;s request log records your server&rsquo;s IP address. [TO CONFIRM: how long those logs are kept.] You can turn it off in his standing orders; your phone is then not rung while the app is closed.</li>
+      <li><strong>Usage figures and crash reports, only if you agree.</strong> Jeeves asks whether he may send usage figures. If you say yes, your server, and the apps, send a fixed list of counts and settings (numbers, yes-or-no values, versions and platform names, never free text), and crash reports from the apps (error type, the code location, app and system version), to PostHog&rsquo;s service in the EU, in our PostHog project. They carry a random install identifier, made when you agree and deleted when you withdraw, and PostHog is told not to work out a location from the IP address. You can withdraw at any time from his Orders. [TO CONFIRM: how long PostHog keeps them.]</li>
+      <li><strong>Feedback you send.</strong> A message you send us from Feedback goes, when you press Send, to the same PostHog project with the app and its version, the kind of device, its system version and the screen you were on, under an identifier made for that message alone. We copy it into our private issue tracker on GitHub to act on it. [TO CONFIRM: how long feedback is kept.] A picture you attach goes to our wake-up service, with your licence&rsquo;s identifier for checking, is stripped of its hidden details (location, camera data and the like), and is kept in our private storage in the EU and on our own computer for ninety days, then deleted.</li>
+      <li><strong>Crash reports kept on your server.</strong> When an app crashes, it reports to your server, which keeps the report. The software also tries to file it on our private GitHub issue tracker using the server&rsquo;s own GitHub sign-in; that succeeds only on a server signed in to GitHub with access to our tracker, which yours will not have unless we have given it.</li>
     </ul>
 
+    <h2 id="other">Other services</h2>
+    <ul>
+      <li><strong>Tailscale</strong> connects your phone and your server over a private network in your own name. Tailscale learns which devices are in your network and their addresses; what you and Jeeves say passes encrypted between your devices. Turning on HTTPS in Tailscale has a certificate issued for your server&rsquo;s name on your network; Tailscale&rsquo;s documentation says such names appear in public certificate logs.</li>
+      <li><strong>Google Cloud</strong>, if you install there: his machine, disk, snapshots, backup bucket and the store for his keys (Secret Manager) are all in your own project, billed to you, and subject to Google&rsquo;s terms. The installer places them in the <code>us-central1</code> region unless you choose another. His first invitation to your phone is also printed to the machine&rsquo;s console, which anyone with access to your project can read.</li>
+      <li><strong>Notifications with your own push key.</strong> If your household has its own Apple push key, notifications go from your server straight to Apple and include the text of the notification and the name of the matter, unless work-hours cover is on, which replaces personal words (though not his replies to you) with a plain line. With your own Google key, Android notifications carry no text.</li>
+      <li><strong>Google Firebase, on Android.</strong> Jeeves for Android registers with Google&rsquo;s Firebase Cloud Messaging, in our Firebase project, so that it can be woken; Firebase&rsquo;s analytics are turned off. Its code scanner (Google ML Kit) may send Google anonymous usage information when it is opened.</li>
+      <li><strong>World news.</strong> Unless you turn it off, each morning your server fetches the public news feeds of the BBC, The Guardian, NPR and Al Jazeera. They receive an ordinary web request from your server&rsquo;s address, and nothing else.</li>
+      <li><strong>Weather.</strong> Open-Meteo receives a latitude and longitude (your home, if you set one, and the places of your trips) with a timezone, and no name or account.</li>
+      <li><strong>Google Maps</strong>, if you add a key: places and coordinates for travel times and directions. On a journey, Jeeves for Travel sends your phone&rsquo;s approximate location to your server, which may pass it to Google to work out the time to your next departure; your server does not write it down.</li>
+      <li><strong>Optional read-only connections</strong> that you set up with your own keys: Slack, Linear, Notion, GitHub, Google Hotels through SerpApi, and Booking.com through the RapidAPI service. Each receives only the requests needed for that feature.</li>
+      <li><strong>Tracing</strong>, only if you switch it on and give your own Honeycomb key: a fixed list of technical details about his work goes to your own Honeycomb account.</li>
+      <li><strong>The apps themselves</strong> are distributed by Apple&rsquo;s TestFlight, Google&rsquo;s Firebase App Distribution and GitHub, under their own terms; they know who was invited to test.</li>
+    </ul>
+
+    <h2 id="backups">Backups</h2>
+    <p>Backups are off until you arm them. To arm them, Jeeves shows you twelve words once, on your own device, and asks you to type them back. He does not store the words. From them he makes the key that seals each archive (AES-256-GCM), and keeps that key on your server: in the macOS Keychain on a Mac, or in a file on the same disk elsewhere. Sealed archives are written:</p>
+    <ul>
+      <li>on a Mac, by default to your own iCloud Drive, or to another folder you choose;</li>
+      <li>on a Google Cloud install, on his machine, with copies sent to the backup bucket in your project.</li>
+    </ul>
+    <p>Neither Apple, Google nor we can open the archives. Anyone who can read your server itself, including its snapshots, can read the key and so open them. If your server is lost, the twelve words are the only way to open the archives; we cannot recover them for you.</p>
+
     <h2 id="security">Security</h2>
-    <p>Your data stays on your device. Its files are restricted to your user account, network connections use HTTPS, and backups are encrypted.</p>
+    <p>His files are restricted to the account he runs under. Your phone reaches your server only through your Tailscale network: a Google Cloud install has no public address and no open port, and on a Mac he listens only on the Mac itself unless you choose otherwise. His connections to other services use HTTPS. Backups are sealed as described above. What he keeps on your server is not encrypted by Jeeves itself today.</p>
 
     <h2 id="deletion">Retention and deletion</h2>
-    <p>Data is kept on your Mac until you delete it.</p>
+    <p>What Jeeves keeps stays on your server until you or he deletes it. He keeps only the recent part of each conversation&rsquo;s history; the working transcripts Claude Code keeps are removed when their conversation is retired. Backups keep the 24 most recent archives and one a day for 30 days.</p>
     <h3>To revoke Google access</h3>
     <p>Go to your Google Account, then Security, then Third-party apps &amp; services (<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>), choose Jeeves, and select Remove access.</p>
-    <h3>To remove Jeeves and everything he stores</h3>
+    <h3>To remove Jeeves and everything he stores, on a Mac</h3>
     <ol>
       <li>In the app, open the gear menu, choose Jeeves&rsquo;s Service&hellip; and then Dismiss Jeeves, choosing to delete his household folder. (Alternatively, delete <code>~/Library/Application Support/Jeeves</code> yourself.)</li>
       <li>Delete the app.</li>
       <li>Delete any backup archives from your backup folder.</li>
+      <li>Claude Code keeps its own working transcripts under <code>~/.claude/projects</code>. If a folder named after his household folder is still there, delete it.</li>
     </ol>
+    <h3>To remove Jeeves from Google Cloud</h3>
+    <p>Run the installer with <code>leave</code>: it removes his machine, disk, network and keys, and keeps his backup bucket and a last snapshot of his disk. Run it with <code>forget</code> to delete those too. Or delete the Google Cloud project.</p>
+    <h3>What we keep</h3>
+    <p>Pictures attached to feedback are deleted after ninety days. [TO CONFIRM: retention of feedback messages, of PostHog data, and of the download and wake-up services&rsquo; logs.] To have usage figures tied to your install identifier deleted, withdraw in his Orders and write to us.</p>
+
+    <h2 id="site">This website</h2>
+    <p>This website is hosted by GitHub Pages, which receives your IP address and browser details when you visit, under GitHub&rsquo;s privacy statement. Its pages load fonts from Google Fonts, and the install page loads its button image from Google, so your browser also contacts Google. The site sets no cookies and runs no scripts of its own.</p>
 
     <h2 id="children">Children</h2>
-    <p>Jeeves is not directed at children, and is not intended for anyone under 16.</p>
+    <!-- TO CONFIRM: the minimum age. The previous policy said 16. -->
+    <p>Jeeves is not directed at children, and is not intended for anyone under [TO CONFIRM: minimum age].</p>
+
+    <h2 id="rights">Your rights</h2>
+    <!-- TO CONFIRM: the applicable law, our role and lawful basis for what reaches us, and how to exercise rights. -->
+    <p>Almost everything Jeeves holds is on your server, where you can read, correct or delete it yourself. For what reaches us, [TO CONFIRM: your rights under the applicable data-protection law, our lawful basis for processing, and how to ask for access or deletion]. Write to <a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a>.</p>
 
     <h2 id="changes">Changes to this policy</h2>
     <p>If this policy changes, we will post the update on this page with a new date.</p>
 
     <h2 id="contact">Contact</h2>
-    <p>Questions about privacy: <a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a>.</p>
+    <p>Questions about privacy: <a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a>. The terms of your licence are on the <a href="/terms/">Terms</a> page.</p>
   </article>
 </main>
-<footer><div class="in"><span>&copy; 2026 Nishkarsh Sharma</span><nav aria-label="Footer"><a href="/">Home</a><a href="/privacy">Privacy</a><a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a></nav></div></footer>
+<footer><div class="in"><span>&copy; 2026 Nishkarsh Sharma</span><nav aria-label="Footer"><a href="/">Home</a><a href="/privacy">Privacy</a><a href="/terms/">Terms</a><a href="mailto:support@ringforjeeves.com">support@ringforjeeves.com</a></nav></div></footer>
 </body>
 </html>
